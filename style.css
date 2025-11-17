@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap');
+
+body {
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: "Rock Salt", cursive;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #e2e1e1;
+}
+
+main {
+
+    border: .3rem solid #654321 ;
+    border-radius: 1rem ;
+    padding: 3rem;
+
+    background-color: #274C43;
+
+}
+
+form {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1rem;
+    border: .1rem solid;
+    border-radius: .6rem;
+    background-color: #3d3d3d88;
+}
+
+.input-item {
+
+    padding: .5rem;
+    border: .13rem solid;
+    margin: 1rem;
+
+}
+
+.button-item {
+
+        cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: .8rem;
+    color: #ffffff60;
+    background-color: #6d360098;
+    border-radius: .6rem;
+
+}
+.button-item:hover {
+    transition: .4s ease-in-out;
+    background-color: #9e4f00;
+    color: #fff;
+    border-radius: .2rem;
+
+}
+
+
+.containerLista {
+
+
+    margin: 1rem;
+    padding: .5rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+.containerItemLista {
+
+    display: flex;
+    justify-content: start;
+    width: 100%;
+}
+
+.nomeTarefa {
+    cursor:pointer;
+    margin: 0rem 1rem;
+    font-size: 1rem;
+}
+
+.nomeChecked {
+    color: #ff0000;
+    cursor:pointer;
+}
+
+.texto-data {
+    font-size: 12px;
+    line-height: 20px;
+}
